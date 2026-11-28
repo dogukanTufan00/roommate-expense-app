@@ -52,3 +52,6 @@ android/.kotlin/
 
 # Project-specific Firebase config; each developer downloads their own (see README, "Push notifications").
 android/app/google-services.json
+
+# Yerel ajan notlari (GitHub'a girmez)
+docs/STATUS.md
