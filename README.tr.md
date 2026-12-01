@@ -2,6 +2,8 @@
 
 # Evce — Mobil Uygulama
 
+[![CI](https://github.com/dogukanTufan00/roommate-expense-app/actions/workflows/ci.yml/badge.svg)](https://github.com/dogukanTufan00/roommate-expense-app/actions/workflows/ci.yml)
+
 Shared Expense Tracking System REST API'si için geliştirilmiş bir Flutter Android istemcisidir. Evce, ev arkadaşlarının ortak giderlerini kaydetmesine, kimin kime ne kadar borçlu olduğunu görmesine, ödemeleri kaydetmesine ve aylık özeti PDF olarak dışa aktarmasına yardımcı olur.
 Backend [dogukanTufan00/shared-expense-tracking-system](https://github.com/dogukanTufan00/shared-expense-tracking-system) deposunda yer alır ve uygulamanın çalışması için çalışır durumda olmalıdır.
 

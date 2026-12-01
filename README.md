@@ -2,6 +2,8 @@
 
 # Evce — Mobile App
 
+[![CI](https://github.com/dogukanTufan00/roommate-expense-app/actions/workflows/ci.yml/badge.svg)](https://github.com/dogukanTufan00/roommate-expense-app/actions/workflows/ci.yml)
+
 A Flutter Android client for the Shared Expense Tracking System REST API. Evce helps roommates record shared household expenses, see who owes whom, record payments, and export a monthly statement as PDF.
 The backend lives in [dogukanTufan00/shared-expense-tracking-system](https://github.com/dogukanTufan00/shared-expense-tracking-system) and must be running for the app to work.
 
